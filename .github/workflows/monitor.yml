@@ -1,4 +1,4 @@
-name: Monitor Senegal La Poste Site
+name: Monitor Senegal La Poste 
 
 on:
   schedule:
